@@ -95,7 +95,7 @@ When $d \le 250.0\text{ m}$ and the intersection is not already latched active, 
 * **Arduino IDE** with ESP32 board support and libraries: `WiFi`, `PubSubClient`, `TinyGPSPlus`
 * **Python 3** with `paho-mqtt>=2.0.0` (required for `mqtt.CallbackAPIVersion.VERSION2`):
   ```bash
-  pip install -r requirements.txt
+  pip install "paho-mqtt>=2.0.0"
   ```
 
 ### 2. Configure & Flash the ESP32 Boards
