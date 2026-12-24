@@ -1,6 +1,6 @@
 # Automated Green Corridor System (AGCS)
 
-An IoT-based emergency vehicle traffic preemption prototype developed at the Department of Electronics and Communication Engineering, **The National Institute of Engineering (NIE), Mysuru**. AGCS clears traffic ahead of an approaching ambulance by combining **long-range GPS geofencing** (`250.0 m` advance preemption) with **short-range physical IR clearance sensing** (restoring normal signals only after the vehicle passes the junction).
+An IoT-based emergency vehicle traffic preemption prototype. AGCS clears traffic ahead of an approaching ambulance by combining **long-range GPS geofencing** (`250.0 m` advance preemption) with **short-range physical IR clearance sensing** (restoring normal signals only after the vehicle passes the junction).
 
 ---
 
