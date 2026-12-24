@@ -1,0 +1,14 @@
+# Local credentials
+secrets.h
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & temporary bundles
+.DS_Store
+Thumbs.db
+repo_bundle.txt
+*.zip
